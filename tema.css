@@ -1,0 +1,119 @@
+/* TEMA DARK - MIDNIGHT NAVY + SILVER */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --page-bg: #0b1424;
+  --sidebar-bg: #101c30;
+  --card-bg: #17243a;
+  --input-bg: #101c30;
+
+  --text-primary: #edf2fa;
+  --text-secondary: #9daabd;
+  --border-color: #2c3b52;
+
+  --silver: #c2ccd9;
+}
+
+/* TEMA LIGHT */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --page-bg: #f3f5f8;
+  --sidebar-bg: #ffffff;
+  --card-bg: #ffffff;
+  --input-bg: #f5f7fa;
+
+  --text-primary: #182338;
+  --text-secondary: #68758a;
+  --border-color: #dce2ea;
+
+  --silver: #526782;
+}
+
+/* DASAR HALAMAN */
+body {
+  background: var(--page-bg);
+  color: var(--text-primary);
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+/* SIDEBAR */
+.sidebar {
+  background: var(--sidebar-bg);
+  border-color: var(--border-color);
+}
+
+/* KARTU */
+.summary-card,
+.target-form-section,
+.goal-card,
+.empty-target,
+.profile-card,
+.profile-section {
+  background: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+/* TEKS */
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content strong,
+.main-content label {
+  color: var(--text-primary);
+}
+
+.main-content p,
+.main-content small {
+  color: var(--text-secondary);
+}
+
+/* INPUT */
+input,
+select,
+textarea {
+  background: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border-color);
+}
+
+/* TOMBOL TEMA */
+.theme-toggle {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 15px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--silver);
+  transform: translateY(-1px);
+}
+.theme-toggle {
+  margin: 20px 0;
+  width: 100%;
+  padding: 12px;
+  border-radius: 9px;
+  border: 1px solid var(--border);
+  background: var(--navy-light);
+  color: var(--text);
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  transition: 0.25s;
+}
+
+.theme-toggle:hover {
+  border-color: var(--silver);
+}
